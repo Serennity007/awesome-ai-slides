@@ -121,6 +121,7 @@
 
 | 名称 | 做什么 | 免费额度 | 形态 |
 | --- | --- | --- | --- |
+| [Orkas](https://github.com/Orkas-AI/Orkas) | 调度 PptMaker，把提纲或参考资料制作成可编辑的 PowerPoint 演示文稿。 | limited | 开源桌面应用 |
 | [PPTAgent](https://github.com/icip-cas/PPTAgent) | 研究型框架：从源文档规划、撰写并反思式改进 PowerPoint。 | free | 开源框架 |
 | [Claude for Microsoft 365](https://claude.com/claude-for-microsoft-365) | Claude 的 Office 插件，可在对话中起草和修改 PowerPoint，也覆盖 Word、Excel、Outlook。 | unknown | Office 插件 |
 | [NotebookLM](https://notebooklm.google.com) | 谷歌的调研笔记本，能把资料变成幻灯片、音频概览和学习材料。 | free | 网页 |

@@ -121,6 +121,7 @@ For people who want an agent or a skill to do the planning and assembling, or wh
 
 | Name | What it does | Free tier | Form |
 | --- | --- | --- | --- |
+| [Orkas](https://github.com/Orkas-AI/Orkas) | Coordinates PptMaker to turn an outline or source notes into an editable PowerPoint deck. | limited | OSS desktop app |
 | [PPTAgent](https://github.com/icip-cas/PPTAgent) | Research framework that plans, writes and reflectively improves PowerPoint decks from source documents. | free | OSS framework |
 | [Claude for Microsoft 365](https://claude.com/claude-for-microsoft-365) | Claude add-in that drafts and edits PowerPoint decks, plus Word, Excel and Outlook work, from chat. | unknown | Office add-in |
 | [NotebookLM](https://notebooklm.google.com) | Google's research notebook turns sources into slide decks, audio overviews and study material. | free | Web app |
