@@ -11,6 +11,7 @@
 ![License: MIT](https://img.shields.io/badge/License-MIT-blue)
 ![Updated](https://img.shields.io/badge/updated-2026--12--12-green)
 ![Entries](https://img.shields.io/badge/entries-58-orange)
+[![link check](https://img.shields.io/github/actions/workflow/status/Serennity007/awesome-ai-slides/link-check.yml?style=flat-square&label=link-check)](https://github.com/Serennity007/awesome-ai-slides/actions/workflows/link-check.yml)
 
 You have a meeting in 30 minutes and no deck — or a defense next week, a pitch on Friday, a lesson tomorrow morning. This list is for people who need slides they can actually present, with a checked link, a free-tier signal and a form factor in every row. It covers hosted products, Chinese-first tools and open-source stacks, with no affiliate links and a check log in [`link-check.tsv`](link-check.tsv).
 
@@ -165,6 +166,8 @@ The deck is only half the job. These tools help with rehearsal, filler words and
 - **Cloudflare bot-blocks.** A few sites (`gamma.app`, `canva.com`) block automated clients with HTTP 403. The raw status is kept in the log instead of being relabelled as success; those entries stay because they are long-established products, not because the check passed.
 - **What this does not prove.** A reachable link is not a safe product, a good fit or a stable price. Free limits change often. Features and prices here follow the vendor's official page on the check date; verify before you rely on a quota or export format.
 - **No paid placement.** Nothing in this list is paid, sponsored or affiliate. If a tool cannot be verified, it is left out.
+
+- **This page re-checks itself.** The [`link-check`](.github/workflows/link-check.yml) GitHub Action re-requests every link here every Monday and on README changes; a red run means a link died and is queued for repair.
 
 ## Pitfalls
 

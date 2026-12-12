@@ -11,6 +11,7 @@
 ![License: MIT](https://img.shields.io/badge/License-MIT-blue)
 ![Updated](https://img.shields.io/badge/updated-2026--12--12-green)
 ![Entries](https://img.shields.io/badge/entries-58-orange)
+[![link check](https://img.shields.io/github/actions/workflow/status/Serennity007/awesome-ai-slides/link-check.yml?style=flat-square&label=link-check)](https://github.com/Serennity007/awesome-ai-slides/actions/workflows/link-check.yml)
 
 半小时后要开会，PPT 还没开始；也可能是下周答辩、周五见投资人、明天早上的第一节课。这份清单只收讲得出去、试得起的东西：每条都有核验过的链接、免费额度和使用形态，覆盖在线产品、中文本土工具和开源方案。没有返佣和付费收录，检查记录在 [`link-check.tsv`](link-check.tsv)。
 
@@ -165,6 +166,8 @@
 - **Cloudflare 拦截。** 少数站点（`gamma.app`、`canva.com`）对自动化客户端返回 403。记录里保留原始状态码，不把它改写成成功；这些条目保留是因为产品长期存在，而不是因为检查通过。
 - **这不能证明什么。** 链接能打开，不等于产品安全、适合你、价格稳定。免费额度经常变；功能和价格以检查当天官网为准，依赖某个额度或导出格式前请再确认。
 - **没有付费收录。** 本清单不接受付费、赞助或返佣。无法核实的工具不列。
+
+- **本页会自检。** [`link-check`](.github/workflows/link-check.yml) GitHub Action 每周一和 README 变更时重新请求所有链接；变红说明有链接失效、等待修复。
 
 ## 避坑
 
